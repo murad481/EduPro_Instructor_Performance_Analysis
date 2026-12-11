@@ -1,0 +1,61 @@
+CourseID,AssignedInstructorCount,AvgAssignedTeacherRating,CourseName,CourseCategory,CourseRating
+CR00001,25,2.6628,Python Basics,Programming,4.74
+CR00002,20,2.9515000000000002,Java Programming,Programming,2.43
+CR00003,27,2.714074074074074,C++ for Beginners,Programming,3.85
+CR00004,27,2.7503703703703706,Advanced Python,Programming,2.88
+CR00005,29,2.6886206896551723,Full Stack Development,Programming,1.28
+CR00006,15,3.208666666666667,Graphic Design Basics,Design,2.72
+CR00007,16,3.19125,UI/UX Design,Design,2.61
+CR00008,15,3.23,Photoshop Mastery,Design,1.52
+CR00009,19,3.2189473684210523,Web Design Fundamentals,Design,4.51
+CR00010,18,3.1744444444444446,3D Modeling,Design,4.45
+CR00011,16,3.9056249999999997,Entrepreneurship 101,Business,2.69
+CR00012,18,3.8855555555555554,Business Strategy,Business,3.64
+CR00013,20,3.8954999999999997,Finance for Startups,Business,2.0
+CR00014,18,3.8666666666666663,Sales Mastery,Business,3.15
+CR00015,19,3.8773684210526316,Leadership Essentials,Business,1.96
+CR00016,30,2.6653333333333333,Digital Marketing,Marketing,4.72
+CR00017,28,2.8217857142857143,SEO Mastery,Marketing,4.79
+CR00018,28,2.8267857142857147,Social Media Marketing,Marketing,2.01
+CR00019,28,2.7471428571428573,Content Marketing,Marketing,2.98
+CR00020,25,2.7356,Email Marketing,Marketing,4.11
+CR00021,7,3.5285714285714285,Data Analysis with Python,Data Science,3.6
+CR00022,7,3.5285714285714285,Data Visualization,Data Science,3.65
+CR00023,7,3.5285714285714285,Machine Learning Fundamentals,Data Science,3.02
+CR00024,7,3.5285714285714285,Big Data Analytics,Data Science,2.57
+CR00025,7,3.5285714285714285,Statistical Analysis,Data Science,3.74
+CR00026,18,2.872777777777778,Intro to Machine Learning,Machine Learning,4.73
+CR00027,17,2.643529411764706,Neural Networks,Machine Learning,1.81
+CR00028,21,2.6514285714285712,Deep Learning,Machine Learning,3.89
+CR00029,20,2.644,Natural Language Processing,Machine Learning,1.13
+CR00030,21,2.6404761904761904,Reinforcement Learning,Machine Learning,1.73
+CR00031,9,3.468888888888889,Network Security,Cybersecurity,1.91
+CR00032,9,3.468888888888889,Ethical Hacking,Cybersecurity,2.38
+CR00033,9,3.468888888888889,Cybersecurity Fundamentals,Cybersecurity,3.93
+CR00034,9,3.468888888888889,Data Encryption,Cybersecurity,1.35
+CR00035,9,3.468888888888889,Cyber Threat Intelligence,Cybersecurity,4.94
+CR00036,7,3.2671428571428573,Agile Project Management,Project Management,4.68
+CR00037,7,3.2671428571428573,Scrum Essentials,Project Management,3.45
+CR00038,7,3.2671428571428573,Risk Management,Project Management,4.84
+CR00039,7,3.2671428571428573,Project Planning,Project Management,1.23
+CR00040,7,3.2671428571428573,Leadership in Projects,Project Management,1.51
+CR00041,8,3.6425,Financial Accounting,Finance,2.47
+CR00042,8,3.6425,Investment Strategies,Finance,4.1
+CR00043,8,3.6425,Corporate Finance,Finance,4.14
+CR00044,7,3.69,Personal Finance,Finance,2.75
+CR00045,8,3.6425,Financial Modeling,Finance,1.59
+CR00046,8,3.57375,AI for Beginners,Artificial Intelligence,1.2
+CR00047,8,3.57375,Natural Language Processing,Artificial Intelligence,2.68
+CR00048,8,3.57375,AI Ethics,Artificial Intelligence,3.64
+CR00049,8,3.57375,Deep Learning,Artificial Intelligence,3.11
+CR00050,8,3.57375,Computer Vision,Artificial Intelligence,4.55
+CR00051,20,3.2090000000000005,HTML & CSS,Web Development,1.3
+CR00052,15,3.214,JavaScript Mastery,Web Development,2.2
+CR00053,17,3.224705882352941,React for Beginners,Web Development,2.67
+CR00054,21,3.244285714285714,Backend Development with Node.js,Web Development,3.32
+CR00055,18,3.216666666666667,Full-Stack Web Development,Web Development,4.74
+CR00056,13,3.3153846153846156,Google Ads Mastery,Digital Marketing,3.15
+CR00057,13,3.3153846153846156,SEO for E-commerce,Digital Marketing,3.89
+CR00058,13,3.3153846153846156,Social Media Strategy,Digital Marketing,4.44
+CR00059,12,3.3074999999999997,Affiliate Marketing,Digital Marketing,4.66
+CR00060,13,3.3153846153846156,Content Creation,Digital Marketing,2.14

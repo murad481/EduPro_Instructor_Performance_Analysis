@@ -1,0 +1,4 @@
+RatingTier,Instructors,Transactions,MeanTeacherRating,MeanLinkedCourseRating
+Low (<3),21,1604,2.07,3.1519540961683816
+Mid (3 to <4),28,1576,3.431785714285714,3.0687213293212023
+High (>=4),11,6820,4.358181818181818,2.9889478879706157

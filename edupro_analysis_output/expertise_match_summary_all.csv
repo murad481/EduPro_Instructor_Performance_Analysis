@@ -1,0 +1,3 @@
+ExpertiseMatch,Transactions,AverageCourseRating,AverageTeacherRating,Group
+False,5889,3.164710477160808,4.5185736118186455,Expertise does not match course category
+True,4111,3.0639236195572854,3.4706421795183653,Expertise matches course category

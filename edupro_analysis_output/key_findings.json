@@ -1,0 +1,61 @@
+{
+  "records": {
+    "users": 3000,
+    "teachers": 60,
+    "courses": 60,
+    "transactions": 10000
+  },
+  "ratings": {
+    "average_teacher_rating": 3.125,
+    "average_course_rating": 3.098,
+    "teachers_with_rating_below_2": 9,
+    "courses_with_rating_below_2": 13
+  },
+  "adoption": {
+    "active_users": 3000,
+    "users_with_multiple_distinct_courses": 1380,
+    "multi_course_user_rate": 0.46,
+    "average_transactions_per_user": 3.333,
+    "repeated_user_course_pairs": 0
+  },
+  "course_quality_and_demand": {
+    "highest_rated_category": "Marketing",
+    "highest_category_average_rating": 3.722,
+    "lowest_rated_category": "Machine Learning",
+    "lowest_category_average_rating": 2.658,
+    "course_rating_transaction_count_correlation": 0.294
+  },
+  "instructor_evaluation": {
+    "top_two_teacher_ids": [
+      "TC00042",
+      "TC00040"
+    ],
+    "top_two_transaction_share": 0.6086,
+    "teacher_rating_transaction_count_correlation_all": 0.318,
+    "teacher_rating_transaction_count_correlation_excluding_top_two": -0.107,
+    "teacher_rating_vs_assigned_course_rating_correlation": 0.0,
+    "teacher_experience_vs_teacher_rating_correlation": 0.598,
+    "expertise_match_rate_all_transactions": 0.4111,
+    "expertise_match_rate_excluding_top_two": 0.8043
+  },
+  "financial_data": {
+    "total_recorded_amount": 911323.47,
+    "positive_amount_transactions": 3597,
+    "zero_amount_transactions": 6403,
+    "amount_equals_course_price_for_all_transactions": true,
+    "currency_unit": "Not specified in the workbook"
+  },
+  "relationship_checks": {
+    "all_primary_keys_unique": true,
+    "all_user_references_valid": true,
+    "all_course_references_valid": true,
+    "all_teacher_references_valid": true
+  },
+  "not_available_in_dataset": [
+    "Written learner reviews or review sentiment",
+    "Individual learner satisfaction scores linked to transactions",
+    "Course completion, attendance, or learning outcomes",
+    "Direct platform trust or credibility measure",
+    "Refunds, discounts, taxes, failed payments, or net collected revenue"
+  ]
+}

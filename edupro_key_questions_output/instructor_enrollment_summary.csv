@@ -1,0 +1,61 @@
+TeacherID,EnrollmentTransactions,DistinctCourses,DistinctUsers,TeacherName,Expertise,TeacherRating
+TC00001,36,15,35,Leonard Montgomery,Cybersecurity,3.24
+TC00002,68,9,67,Jill Day,Digital Marketing,4.14
+TC00003,59,15,59,Amber Torres,Design,1.56
+TC00004,47,8,46,Kristi Scott,Machine Learning,4.39
+TC00005,47,18,46,David Williams,Finance,3.11
+TC00006,48,15,48,Rebecca Webb,Cybersecurity,3.36
+TC00007,49,9,47,Angela Beard,Machine Learning,4.36
+TC00008,133,9,118,Steven Walker,Data Science,3.54
+TC00009,58,15,57,Alexander Tucker,Project Management,2.22
+TC00010,81,17,80,Frances Sanchez,Data Science,2.18
+TC00011,46,9,41,Carol Edwards,Artificial Intelligence,3.55
+TC00012,26,9,26,Christopher Nelson,Cybersecurity,3.85
+TC00013,23,14,23,Brian Carrillo,Digital Marketing,3.42
+TC00014,57,13,57,Susan Randolph,Project Management,2.45
+TC00015,61,20,60,John Armstrong,Data Science,3.07
+TC00016,108,17,107,David Carlson,Data Science,2.92
+TC00017,51,17,51,Brian Perez,Digital Marketing,2.33
+TC00018,93,8,89,Kari Pierce,Project Management,4.28
+TC00019,35,17,35,Tommy Haynes,Digital Marketing,3.4
+TC00020,25,14,25,Tara Reynolds,Digital Marketing,3.23
+TC00021,51,9,51,Adam Holmes,Machine Learning,3.99
+TC00022,42,16,42,John Holmes,Digital Marketing,2.5
+TC00023,95,18,94,Robert Mack,Finance,2.99
+TC00024,57,8,52,Michael Kim,Digital Marketing,4.22
+TC00025,48,15,48,Justin Pham,Web Development,2.17
+TC00026,51,15,49,Patrick Wilson,Web Development,2.83
+TC00027,133,13,131,Laurie Michael,Artificial Intelligence,1.55
+TC00028,161,16,160,Timothy Bailey,Business,1.06
+TC00029,66,18,62,David Webb,Artificial Intelligence,3.1
+TC00030,54,17,54,David Aguirre,Artificial Intelligence,3.01
+TC00031,164,15,164,Brenda Mercer,Cybersecurity,1.86
+TC00032,36,15,35,James Holder,Cybersecurity,3.11
+TC00033,137,8,128,Wesley Garcia,Design,4.04
+TC00034,51,15,51,Brandon Dawson,Web Development,2.79
+TC00035,38,14,38,Sharon Jackson,Digital Marketing,3.13
+TC00036,46,15,46,Brenda Mclean,Digital Marketing,1.39
+TC00037,117,10,110,Debra Escobar,Finance,4.39
+TC00038,70,18,70,Jeffrey Clark,Digital Marketing,2.38
+TC00039,41,16,40,Elizabeth Bishop,Finance,3.31
+TC00040,3025,55,454,Kimberly Miller,Cybersecurity,4.58
+TC00041,44,7,44,Kevin Simpson,Artificial Intelligence,3.55
+TC00042,3061,55,454,Yolanda Levine,Machine Learning,4.97
+TC00043,68,14,68,John Williams,Project Management,1.05
+TC00044,77,14,77,Barbara Maynard,Finance,2.61
+TC00045,56,17,56,Emily Gutierrez,Web Development,1.07
+TC00046,31,9,31,Brent Walters,Cybersecurity,3.87
+TC00047,65,14,64,Brad Griffin,Design,1.79
+TC00048,33,15,33,Theresa Gonzalez,Finance,3.18
+TC00049,95,16,92,Valerie Wiley,Machine Learning,3.46
+TC00050,24,15,24,Alexander Williams,Digital Marketing,3.41
+TC00051,63,14,63,John Obrien,Design,1.77
+TC00052,97,19,92,Susan Johnson,Business,3.43
+TC00053,120,9,116,Aaron Kirby,Marketing,4.29
+TC00054,46,9,44,Shelby Patrick,Artificial Intelligence,4.28
+TC00055,37,8,37,Alison Wilson,Cybersecurity,3.53
+TC00056,123,8,106,Alexis Everett,Programming,3.95
+TC00057,49,15,48,Brittany Scott,Data Science,3.44
+TC00058,138,10,121,Andrew Anderson,Web Development,3.71
+TC00059,47,10,47,Noah Stewart,Cybersecurity,3.82
+TC00060,92,15,88,Benjamin Gray,Project Management,3.32
